@@ -77,3 +77,30 @@ The new energy level, given the current energy level e, L-spin land R-spin ris (
 
 The L-spin, R-spin, and energy are properties that are "remembered" by the particle.
 
+## connected boxes
+
+Now the scientists have devised an experiment: they have connected the right side of the box to the left side. 
+
+Every time a particle leaves the box on the right in row , 'y' , it re-enters the box on the left in row y. 
+
+The scientists place one particle moving to the right with an L-spin of 1, an R-spin of 1, and an energy level of 0 in the box on the top row. 
+
+For the example input, values ​​are given below for the first few times the particle passed through the box.
+
+## example 
+
+ i |  y |  l |  r |   e
+---+----+----+----+-----
+ 0 |  0 |  1 |  1 |   0
+ 1 |  4 | 10 | 10 | 100
+ 2 |  4 |  2 |  2 | 104
+ 3 |  4 | 17 | 17 | 393
+ 4 |  9 | 15 | 11 | 558
+
+'i' is the number of times the particle has left the box and yis the index of the row where the particle will enter the box. 
+
+The energy of the particle after it leaves the box for the 10th time is 1686.
+
+What is the energy level of the particle after it has left the box for the 10th time?
+
+
