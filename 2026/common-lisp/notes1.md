@@ -1,0 +1,79 @@
+
+## snow atoms 
+
+enter from left , leave on right 
+
+only move in four directions: left, right, up, or down.
+
+## L spin - R spin 
+
+They also have a so-called L-spin and R-spin . The spins are always 1 + modulo 23 , so between 1 and 23 inclusive. 
+
+Every time a particle spins to the left, the L-spin is increased by 1 ( l = l % 23 + 1). 
+
+The same applies to the R-spin when a particle spins to the right. 
+
+A particle spins when it hits a mirror, spinner, or the side of the box.
+
+## perspective 
+
+A turn is always from the perspective of the particle. For example, a particle moves downwards and turns to the left. 
+
+As a result of the turn, the particle now moves to the right.
+
+## mirrors 
+
+How a particle rotates when it hits a mirror depends on the tilt of
+
+the mirror and the direction in which the particle moves. For example,
+
+if a particle moves to the right and '/' hits a mirror, it will rotate to
+
+the left and continue moving upwards. If a particle hits the same
+
+mirror from below, it will rotate to the right and continue moving to
+
+the right.
+
+
+## Collisions
+
+In a collision with a spinner , how a particle continues depends on its current L-spin land R-spin :r
+
+Then l < r the particle turns to the left.
+
+Then l > r the particle turns to the right.
+
+If l == r so, the particle does not rotate.
+
+After a collision with a mirror or spinner, the mirror or spinner is
+
+destroyed, preventing a particle from colliding with it
+
+again. However, when a particle leaves the box, the mirrors and
+
+spinners regenerate.
+
+
+## side collisions
+
+In the event of a collision with a side , the following rules apply:
+
+Upon a collision with the top, the particle rotates to the right.
+
+Upon a collision with the bottom, the particle rotates to the left.
+
+Upon a collision with the left side, the particle rotates to the right when it is in the top half of the box, and otherwise to the left.
+
+On the right side, no collision occurs, and the particle leaves the box.
+
+## energy levels 
+
+Furthermore, a particle has an energy level that scientists are curious about. 
+
+The energy level of a particle changes only when a particle leaves the box. 
+
+The new energy level, given the current energy level e, L-spin land R-spin ris (e + l * r) % 94905947.
+
+The L-spin, R-spin, and energy are properties that are "remembered" by the particle.
+
