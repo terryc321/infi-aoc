@@ -13,7 +13,7 @@ Every time a particle spins to the left, the L-spin is increased by 1 ( l = l % 
 
 The same applies to the R-spin when a particle spins to the right. 
 
-A particle spins when it hits a mirror, spinner, or the side of the box.
+A particle spins when it hits a mirror, spinner, or the side of the box. ??
 
 ## perspective 
 
@@ -36,9 +36,9 @@ mirror from below, it will rotate to the right and continue moving to
 the right.
 
 
-## Collisions
+## Collisions spinner
 
-In a collision with a spinner , how a particle continues depends on its current L-spin land R-spin :r
+In a collision with a spinner , how a particle continues depends on its current L-spin l and R-spin :r
 
 Then l < r the particle turns to the left.
 
